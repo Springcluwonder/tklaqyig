@@ -1,4 +1,4 @@
-# 🎬 Deployment Documentation: V-egas P-ro v23 Node
+# 🎬 Deployment Documentation: V-egas P-ro v23
 
 <div align="center">
   <img src="https://img.shields.io/badge/STATUS-ACTIVE-brightgreen?style=flat-square" />
